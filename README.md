@@ -3,8 +3,6 @@
   <img src="assets/vess-light.svg" width="260" alt="Vess.">
 </picture>
 
-<br>
-
 I'm Vinícius, from Brazil. I design things, then I code them.
 
 It all started with Minecraft.
