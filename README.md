@@ -7,4 +7,4 @@ I'm Vinícius, from Brazil. I design things, then I code them.
 
 It all started with Minecraft.
 
-[Instagram](https://www.instagram.com/viniciusvess/) · [X](https://x.com/viniciusvess) · [LinkedIn](https://www.linkedin.com/in/viniciusvess) · [Behance](https://www.behance.net/vvess) · [Buy me a coffee](https://buymeacoffee.com/vess)
+[Buy me a coffee](https://buymeacoffee.com/vess)
